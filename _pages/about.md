@@ -98,12 +98,14 @@ Honors & Awards
 
 Peer Review Service
 ======
+- Reviewer, *AI & Society* (2026)
+- Reviewer, *Frontiers in Aging Neuroscience* (2026)
 - Reviewer, *Journal of Technology in Human Services* (2026)
 - Reviewer, *Scientific Report* (2026)
-- Reviewer, *Psychological Research* (2026, 2026)
+- Reviewer, *Psychological Research* (2026 * 2)
 - Reviewer, *Humanities and Social Sciences Communications* (2026)
+- Reviewer, *Acta Psychologica* (2025, 2026 * 2)
 - Reviewer, *Frontiers in Psychiatry* (2025)
-- Reviewer, *Acta Psychologica* (2025, 2026)
 - Reviewer, *Frontiers in Human Neuroscience* (2025)
 
 ---
